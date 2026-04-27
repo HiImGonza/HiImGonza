@@ -1,5 +1,5 @@
 # 🚀 Gonzalo Valero Domingo
-### **Deep Learning | Computer Vision | Robotics Specialist** **Zaragoza, Spain** | [LinkedIn](https://linkedin.com/gonzalo) | [Email](mailto:gonzalovalerodo@gmail.com)
+### **Deep Learning | Computer Vision | Robotics Specialist** **Zaragoza, Spain** | [LinkedIn]([https://linkedin.com/gonzalo](https://www.linkedin.com/in/gonzalo-valero-domingo-0601682b8/)) | [Email](mailto:gonzalovalerodo@gmail.com)
 
 ---
 
